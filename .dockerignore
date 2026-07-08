@@ -1,0 +1,22 @@
+.env
+.env.local
+
+__pycache__/
+*.pyc
+*.pyo
+
+.git/
+.gitignore
+
+venv/
+.venv/
+
+node_modules/
+
+.vscode/
+.idea/
+*.log
+
+# Local-only test artifacts
+_*.py
+_*.json

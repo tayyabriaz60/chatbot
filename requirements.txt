@@ -1,0 +1,7 @@
+crawl4ai
+sentence-transformers
+chromadb
+google-genai
+python-dotenv
+fastapi
+uvicorn

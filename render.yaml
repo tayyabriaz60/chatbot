@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: memaar-chatbot
+    env: docker
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
+    healthCheckPath: /health
