@@ -1,0 +1,4 @@
+# Local-only dependencies for scraper/crawl_memaar.py.
+# NOT installed in the Docker image — the deployed chat API never needs this.
+# Install with: pip install -r requirements-scraper.txt
+crawl4ai

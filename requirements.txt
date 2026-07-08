@@ -1,7 +1,7 @@
-crawl4ai
-sentence-transformers
+fastapi
+uvicorn[standard]
+pydantic
 chromadb
+sentence-transformers
 google-genai
 python-dotenv
-fastapi
-uvicorn

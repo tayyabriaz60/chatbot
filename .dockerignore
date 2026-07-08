@@ -20,3 +20,7 @@ node_modules/
 # Local-only test artifacts
 _*.py
 _*.json
+
+# Scraper is local-only, never needed in the deployed image
+scraper/
+requirements-scraper.txt
